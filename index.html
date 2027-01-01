@@ -1,250 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tailwater homepage draft</title>
-<meta name="claude:search" content="Draft homepage for Tailwater, plant software for water and wastewater operators. An animated cutaway treatment plant runs across the top, with a playable month of permit readings, sample questions and answers, product screens and links to every topic page.">
-<meta name="description" content="Tailwater, powered by HydroIntel IQ and built by a 40-year operator: bench sheets, permit limits, eDMR export, pretreatment and biosolids reporting, and CMMS work orders for water and wastewater plants.">
+<title>Tailwater | Powered by HydroIntel IQ</title>
+<meta name="description" content="Tailwater, powered by HydroIntel IQ and built by a 40-year operator: bench sheets, permit limits, eDMR export, lead and copper, pretreatment and biosolids reporting, and CMMS work orders for water and wastewater plants.">
 <link rel="icon" type="image/png" href="images/tailwater-emblem.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<style>
-:root{color-scheme:light;--deep:#0b2d34;--teal:#0f5f6a;--aqua:#37c3cf;--pale:#dff4f5;--ink:#0b2329;--hot:#ff6537;--white:#fff}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
-h1{font-size:clamp(44px,6.4vw,84px)}h2{font-size:clamp(36px,4.4vw,56px)}h3{font-size:26px}
-p{margin:0;max-width:62ch}img{max-width:100%;display:block}a{color:inherit}
-.in{max-width:1240px;margin:auto}
-.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
-header{position:sticky;top:0;z-index:9;background:#fff;padding:10px max(5vw,16px)}
-header .in{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:flex;align-items:center;gap:18px;text-decoration:none;font:700 44px/1 "Barlow Condensed","Arial Narrow",sans-serif}
-.logo img{width:128px;height:128px}.logo small{display:block;margin-top:4px;font:500 18px/1.3 Barlow,sans-serif}
-nav{display:flex;gap:4px 20px;flex-wrap:wrap;justify-content:flex-end}
-nav a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline}
-.btn{display:inline-block;padding:13px 22px;border-radius:6px;background:var(--deep);color:#fff;font:600 17px/1.2 Barlow,sans-serif;text-decoration:none;border:2px solid var(--deep);cursor:pointer}
-.btn:hover{background:var(--teal);border-color:var(--teal)}
-.btn.hot{background:var(--hot);border-color:var(--hot);color:#1d0a03}.btn.hot:hover{background:#ff8259;border-color:#ff8259}
-.btn.line{background:transparent;color:var(--deep)}.btn.line:hover{background:var(--deep);color:#fff}
-:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
-.row{display:flex;gap:12px;flex-wrap:wrap}
-
-.hero{background:linear-gradient(#a9e3e8,#dff4f0 52%,#ffe3cf 74%);overflow:hidden}
-.hero .txt{padding:clamp(28px,4vw,52px) max(5vw,16px) 0}
-.hero p{font-size:clamp(18px,1.6vw,21px);margin:14px 0 22px;max-width:56ch}
-.scene{display:block;width:100%;height:auto;margin:-34px 0 -2px}
-.scene text{font:600 15px Barlow,sans-serif;fill:#fff}
-.scene .num{font:700 30px "Barlow Condensed","Arial Narrow",sans-serif;fill:var(--deep)}
-.scene .lab{fill:#35545a;font-size:14px}
-.flow{fill:none;stroke-width:5;stroke-linecap:round;stroke-dasharray:3 20;animation:flow 1.1s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-23}}
-.bub{animation:up 3.4s linear infinite}@keyframes up{0%{transform:translateY(0);opacity:0}15%{opacity:.9}85%{opacity:.9}100%{transform:translateY(-172px);opacity:0}}
-.surf{animation:surf 5s linear infinite}@keyframes surf{to{transform:translateX(-80px)}}
-.rake{transform-box:fill-box;transform-origin:center;animation:rake 9s ease-in-out infinite alternate}@keyframes rake{from{transform:scaleX(1)}to{transform:scaleX(-1)}}
-.uv{animation:uv 2.2s ease-in-out infinite alternate}@keyframes uv{from{opacity:.55}to{opacity:1}}
-.walk{animation:walk 26s linear infinite alternate}@keyframes walk{from{transform:translateX(0)}to{transform:translateX(330px)}}
-.leg{transform-box:fill-box;transform-origin:top;animation:leg .6s ease-in-out infinite alternate}.leg.b{animation-direction:alternate-reverse}@keyframes leg{from{transform:rotate(-20deg)}to{transform:rotate(20deg)}}
-.fish{animation:fish 9s ease-in-out infinite alternate}@keyframes fish{from{transform:translateX(0)}to{transform:translateX(-90px)}}
-.cloud{animation:cloud 60s linear infinite alternate}@keyframes cloud{to{transform:translateX(220px)}}
-.drop{offset-path:path("M20 204 H250 V250 H470 V330 H760 V215 H905 V300 H1130 V205 H1250 V270 H1400 V232 H1540");animation:drop 16s linear infinite}
-@keyframes drop{to{offset-distance:100%}}
-.tag{animation:tag 16s linear infinite}@keyframes tag{0%,6%,100%{transform:translateY(0)}3%{transform:translateY(-9px)}}
-
-.month{background:var(--deep);color:#fff}
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:center}
-.month p{margin:18px 0 24px}
-#chart{width:100%;height:clamp(300px,34vw,430px);display:block}
-#chart text{font:600 15px Barlow,sans-serif}
-.ctl{display:flex;gap:16px;align-items:center;margin-top:10px}
-.ctl input{flex:1;height:44px;accent-color:var(--aqua)}
-.ctl output{font:700 30px/1 "Barlow Condensed",sans-serif;min-width:88px}
-.month .btn{background:var(--aqua);border-color:var(--aqua);color:#05262b}
-.small{font-size:14px}.month .small{margin:10px 0 0}
-
-.ask{background:var(--aqua)}
-.qs{display:grid;gap:10px;margin-top:24px}
-.qs button{text-align:left;font:600 18px/1.3 Barlow,sans-serif;padding:15px 18px;border:2px solid var(--deep);background:transparent;color:var(--deep);border-radius:6px;cursor:pointer}
-.qs button[aria-pressed=true],.qs button:hover{background:var(--deep);color:#fff}
-.ans{background:#fff;border-radius:14px;padding:clamp(24px,3.5vw,44px);min-height:330px;display:flex;flex-direction:column;gap:16px}
-.ans .big{font-size:clamp(64px,8vw,112px);line-height:.9;color:var(--teal)}
-.ans .q{font-weight:600}.ans .src{margin-top:auto;padding-top:14px;border-top:1px solid #c4dadd;font-size:15px}
-
-.tour{background:var(--pale)}
-.tabs{display:flex;flex-wrap:wrap;gap:6px 24px;margin:22px 0 20px}
-.tabs button{border:0;background:none;padding:10px 0;font:600 17px Barlow,sans-serif;color:var(--ink);cursor:pointer;border-bottom:4px solid transparent}
-.tabs button[aria-pressed=true]{border-color:var(--hot)}
-.rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.rail figure{flex:0 0 100%;margin:0;scroll-snap-align:start}
-.rail img{width:100%;height:auto;border-radius:10px}
-.rail figcaption{padding-top:14px}
-
-.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px);margin-top:30px}
-.topics a{display:grid;grid-template-columns:52px 1fr 24px;gap:16px;align-items:center;padding:18px 0;border-top:1px solid #b9cfd2;text-decoration:none}
-.topics svg{width:44px;height:44px;color:var(--teal);transition:transform .2s}
-.topics a:hover svg{transform:scale(1.15)}.topics a:hover h3{text-decoration:underline}
-.topics b{font-size:24px;transition:transform .2s}.topics a:hover b{transform:translateX(6px)}
-.topics p{font-size:16px}
-
-.who{background:var(--teal);color:#fff}
-.who blockquote{margin:0 0 18px;font:600 clamp(30px,3.7vw,50px)/1.12 "Barlow Condensed","Arial Narrow",sans-serif;text-wrap:pretty}
-.who .two{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}.who svg{width:100%;max-width:330px;margin:auto;display:block}
-
-.end{background:var(--hot);color:#1d0a03}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:34px 0;padding:0;list-style:none}
-.steps li{border-top:4px solid #1d0a03;padding-top:14px}.steps h3{margin-bottom:6px}
-.end .btn.line{color:#1d0a03;border-color:#1d0a03}.end .btn.line:hover{color:#fff;background:#1d0a03}
-footer{background:var(--deep);color:#fff;padding:28px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:15px}
-footer a{padding:6px 0}
-@media(max-width:900px){
- .two,.who .two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
- .scene{width:1180px;max-width:none;margin-top:0;animation:pan 32s ease-in-out infinite alternate}
- @keyframes pan{0%,8%{transform:translateX(0)}92%,100%{transform:translateX(calc(100vw - 1180px))}}
- .who svg{max-width:190px;margin:0}
-}
-@media(max-width:620px){.topics,.steps{grid-template-columns:minmax(0,1fr)}header small{display:none!important}.logo{font-size:32px;gap:12px}.logo img{width:84px;height:84px}nav{gap:0 14px}nav a{font-size:15px}nav a:first-child{display:none}.hero .btn{flex:1 1 100%;text-align:center}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.drop{display:none}.hero{overflow-x:auto}}
-</style>
+<link rel="stylesheet" href="styles.css?v=20261102e">
 </head>
 <body>
-<header><div class="in">
- <a class="logo" href="index.html"><img src="images/tailwater-emblem.png" alt="Tailwater emblem"><span>Tailwater<small>Powered by HydroIntel IQ</small></span></a>
- <nav aria-label="Main"><a href="#topics">What's inside</a><a href="contact.html">Contact</a><a href="https://hydrointel-backend-329952321282.us-east1.run.app/plant/">Sign in</a></nav>
-</div></header>
-<main>
-<section class="hero">
- <div class="txt"><div class="in">
-  <h1>Know on day 10, not day 30.</h1>
-  <p>Tailwater checks your readings against your permit all month, so month end is a review and not a scramble. Built by a 40-year operator for water and wastewater plants.</p>
-  <div class="row">
-   <a class="btn hot" href="mailto:greg@hydrointel.ai?subject=Tailwater%20demo%20link%20request">Request a demo link</a>
-   <a class="btn" href="https://hydrointel-backend-329952321282.us-east1.run.app/plant/">Sign in to Tailwater</a>
-   <a class="btn line" href="https://truerun-pilot-pqszvd6iha-ue.a.run.app/truerun/">Sign in to TrueRun</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <img src="images/tailwater-emblem.png" width="90" height="90" alt="Tailwater emblem">
+      <span class="brand">Tailwater<small>Powered by HydroIntel IQ</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://hydrointel-backend-329952321282.us-east1.run.app/plant/">Sign in</a>
+    </nav>
   </div>
- </div></div>
- <svg class="scene" viewBox="0 0 1600 470" role="img" aria-label="Cutaway of a wastewater plant. Brown water enters on the left, passes through the bar screen, aeration basin, clarifier and UV, and leaves clean into a river on the right.">
-  <defs>
-   <linearGradient id="dirty" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a08a54"/><stop offset="1" stop-color="#7c683b"/></linearGradient>
-   <linearGradient id="mix" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8f9a5c"/><stop offset="1" stop-color="#5f6d3c"/></linearGradient>
-   <linearGradient id="clar" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#7fd3d4"/><stop offset=".65" stop-color="#3f9da3"/><stop offset="1" stop-color="#6a6a3b"/></linearGradient>
-   <linearGradient id="clean" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#7be3ea"/><stop offset="1" stop-color="#1fa3b4"/></linearGradient>
-   <linearGradient id="soil" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#12454f"/><stop offset="1" stop-color="#0b2d34"/></linearGradient>
-   <clipPath id="ab"><rect x="404" y="196" width="352" height="208"/></clipPath><clipPath id="cl"><path d="M884 196H1156V330L1050 400H990L884 330Z"/></clipPath><clipPath id="rv"><path d="M1440 232H1600V470H1440Z"/></clipPath>
-  </defs>
-  <circle cx="1330" cy="92" r="46" fill="#fff4dc"/>
-  <g class="cloud" fill="#fff" opacity=".8"><path d="M930 74q8-26 36-20 14-24 42-8 30-4 30 28z"/><path d="M1130 52q6-16 24-12 12-16 30-4 20 0 20 16z"/></g>
-  <path d="M0 176Q180 86 380 140T800 120T1210 130T1600 96V240H0Z" fill="#8fcfc9"/>
-  <path d="M0 190Q240 128 520 168T1060 158T1600 150V260H0Z" fill="#4fa39c"/>
-  <path d="M0 186H1440V470H0Z" fill="url(#soil)"/><path d="M0 180H1446L1440 194H0Z" fill="#2f7d63"/>
-  <!-- headworks -->
-  <path d="M70 92H300V186H70Z" fill="#f4efe6"/><path d="M220 92H300V186H220Z" fill="#dcd3c4"/><path d="M56 92L84 66H286L314 92Z" fill="#0f5f6a"/><path d="M98 116h34v32H98zM150 116h34v32h-34z" fill="#37c3cf"/><path d="M240 124h36v62h-36z" fill="#0b2d34"/>
-  <path d="M0 212H360V268H0Z" fill="#dcd3c4"/><path d="M0 220H360V260H0Z" fill="url(#dirty)"/>
-  <path d="M182 204l-24 62M200 204l-24 62M218 204l-24 62M236 204l-24 62" stroke="#0b2d34" stroke-width="5"/>
-  <path class="flow" d="M0 240H360" stroke="#e6d9ad"/>
-  <!-- aeration -->
-  <path d="M360 212H404V268H360Z" fill="#dcd3c4"/><path d="M350 220H410V260H350Z" fill="url(#dirty)"/>
-  <path d="M388 176H772V420H388Z" fill="#f4efe6"/><path d="M756 176h16v244h-16z" fill="#cbc1b0"/><rect x="404" y="176" width="352" height="228" fill="#0b2d34"/>
-  <g clip-path="url(#ab)"><rect x="404" y="206" width="352" height="200" fill="url(#mix)"/><path class="surf" d="M400 206q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V222H400Z" fill="#b6bd83"/><g id="bubs" fill="#eef4d8"></g></g>
-  <path d="M420 392H740" stroke="#37c3cf" stroke-width="7" stroke-linecap="round"/>
-  <path d="M380 168H780" stroke="#0b2d34" stroke-width="7"/><path d="M384 138H776M400 138V168M460 138V168M520 138V168M580 138V168M640 138V168M700 138V168M760 138V168" stroke="#0b2d34" stroke-width="3"/>
-  <g class="walk"><g transform="translate(408 90)"><path class="leg" d="M10 48h7v28h-7z" fill="#0b2d34"/><path class="leg b" d="M16 48h7v28h-7z" fill="#15434c"/><path d="M6 24q10-8 21 0v28H6z" fill="#ff6537"/><path d="M6 36h21v5H6z" fill="#fff4dc"/><circle cx="17" cy="14" r="8" fill="#b97a56"/><path d="M6 12q1-12 11-12t11 12h3v3H6z" fill="#fff"/><path d="M24 32l12-4v14l-12 2z" fill="#f4efe6"/></g></g>
-  <!-- pipe -->
-  <path d="M772 212H870V256H772Z" fill="#dcd3c4"/><path d="M756 218H884V250H756Z" fill="#8a9a62"/><path class="flow" d="M760 234H884" stroke="#e9efcf"/>
-  <!-- clarifier -->
-  <path d="M868 176H1172V338L1058 416H982L868 338Z" fill="#f4efe6"/><path d="M1156 176h16v162l-114 78h-10l108-80z" fill="#cbc1b0"/><path d="M884 176H1156V330L1050 400H990L884 330Z" fill="#0b2d34"/>
-  <g clip-path="url(#cl)"><rect x="884" y="206" width="272" height="200" fill="url(#clar)"/><path class="surf" d="M880 206q20-5 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V214H880Z" fill="#a9e8e8"/><path d="M884 322Q1020 300 1156 322V410H884Z" fill="#6b6334" opacity=".75"/></g>
-  <path d="M1020 168V376" stroke="#0b2d34" stroke-width="9"/><g class="rake" stroke="#0b2d34" stroke-width="5" fill="none"><path d="M906 318L1020 372 1134 318M940 300V332M980 300V350M1060 300V350M1100 300V332M906 300H1134"/></g>
-  <path d="M862 168H1178" stroke="#0b2d34" stroke-width="7"/><path d="M998 142h44v26h-44z" fill="#ff6537"/>
-  <path d="M1172 212H1240V256H1172Z" fill="#dcd3c4"/><path d="M1156 218H1262V250H1156Z" fill="#4fc0c8"/><path class="flow" d="M1160 234H1260" stroke="#e8ffff"/>
-  <!-- uv -->
-  <path d="M1236 176H1392V330H1236Z" fill="#f4efe6"/><rect x="1252" y="176" width="124" height="138" fill="#0b2d34"/><rect x="1252" y="206" width="124" height="108" fill="#57c9d6"/>
-  <g class="uv" stroke-linecap="round" stroke-width="13" stroke="#b9a2ff"><path d="M1274 192V296M1301 192V296M1328 192V296M1355 192V296"/></g><path d="M1274 196V292M1301 196V292M1328 196V292M1355 196V292" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-  <!-- river -->
-  <path d="M1440 186L1470 250 1600 250V470H1440Z" fill="#12454f"/>
-  <g clip-path="url(#rv)"><path d="M1440 262H1600V470H1440Z" fill="url(#clean)"/><path class="surf" d="M1430 262q20-9 40 0t40 0 40 0 40 0 40 0 40 0V276H1430Z" fill="#c9f7f8"/><g class="fish"><path d="M1540 352q24-20 48 0-24 20-48 0zM1586 352l16-11v22z" fill="#ff6537"/><circle cx="1552" cy="349" r="2.5" fill="#0b2329"/></g><path d="M1440 440Q1520 418 1600 436V470H1440Z" fill="#0f5f6a"/></g>
-  <path d="M1376 212H1478V256H1376Z" fill="#dcd3c4"/><path d="M1376 218H1478V250H1376Z" fill="#5fd6e0"/><path class="flow" d="M1376 234H1478" stroke="#fff"/><path d="M1476 220q34 4 34 48h-26q0-18-10-20z" fill="#9deef2"/>
-  <!-- tags -->
-  <g class="tag" style="animation-delay:1.5s"><path d="M20 300h172a8 8 0 018 8v62a8 8 0 01-8 8H20a8 8 0 01-8-8v-62a8 8 0 018-8h60l12-26 12 26z" fill="#fff"/><text class="lab" x="28" y="324">BOD coming in</text><text class="num" x="28" y="360">185 mg/L</text></g>
-  <g class="tag" style="animation-delay:5s"><rect x="496" y="268" width="168" height="76" rx="8" fill="#fff"/><text class="lab" x="512" y="292">Dissolved oxygen</text><text class="num" x="512" y="328">1.65 mg/L</text></g>
-  <g class="tag" style="animation-delay:14s"><path d="M1246 360h170a8 8 0 018 8v76a8 8 0 01-8 8h-170a8 8 0 01-8-8v-76a8 8 0 018-8h132l10-96 10 96z" fill="#fff"/><text class="lab" x="1254" y="384">BOD going out</text><text class="num" x="1254" y="416">11.0 mg/L</text><text class="lab" x="1254" y="438">Daily limit 20</text></g>
-  <text x="84" y="450">Headworks</text><text x="510" y="450">Aeration basin</text><text x="982" y="450">Clarifier</text><text x="1284" y="350" style="fill:#fff">UV</text>
-  <circle class="drop" r="9" fill="#fff" stroke="#0b2d34" stroke-width="3"/>
- </svg>
-</section>
-
-<section class="band month"><div class="in two">
- <div><h2>Month end trouble starts early in the month</h2>
-  <p>One bad week pulls the monthly average up. Spot it early and you have three weeks to bring it back. Find it on the 30th and all you can do is report it.</p>
-  <button class="btn" id="play">Play the month</button></div>
- <div><svg id="chart" role="img" aria-label="Running BOD average across a 30 day month against a limit of 15. Caught on day 10 it finishes under the limit. Found at month end it finishes over."></svg>
-  <div class="ctl"><output id="dayOut" for="day">Day 30</output><input id="day" type="range" min="1" max="30" value="30" aria-label="Day of the month"></div>
-  <p class="small">Example numbers, made up to show how a monthly average behaves.</p></div>
-</div></section>
-
-<section class="band ask"><div class="in two">
- <div><h2>Ask your plant a question</h2><div class="qs" id="qs"></div></div>
- <div class="ans" aria-live="polite"><p class="q" id="aq"></p><div class="big" id="an"></div><p id="at"></p><p class="src" id="as"></p></div>
-</div></section>
-
-<section class="band tour"><div class="in">
- <h2>These are the real screens</h2><div class="tabs" id="tabs"></div><div class="rail" id="rail" tabindex="0" aria-label="Tailwater screens"></div>
- <p class="small" style="margin-top:14px">Sample data shown for demonstration. Plant names, permit numbers and readings are not from a real plant.</p>
-</div></section>
-
-<section class="band" id="topics"><div class="in"><h2>Everything in one program</h2><div class="topics" id="tl"></div></div></section>
-
-<section class="band who"><div class="in two">
- <div><blockquote>“Every screen in it came from a problem at one of my plants: a missed sample, a rejected eDMR file, a lost work order.”</blockquote>
- <p style="margin-bottom:24px">Greg Wilson has run water and wastewater plants for 40 years, and still runs them today as a contract operator.</p><a class="btn hot" href="about.html">Who built it</a></div>
- <svg viewBox="0 0 320 240" aria-hidden="true"><path d="M30 176Q36 50 160 44T290 176Z" fill="#fff"/><path d="M160 44q118 0 130 132H214Q214 80 160 44Z" fill="#cfe3e5"/><path d="M138 40h44v136h-44z" fill="#e9f4f5"/><path d="M182 40v136h-12V40z" fill="#b9d3d6"/><path d="M10 176H310q4 24-20 26H30q-24-2-20-26z" fill="#37c3cf"/><path d="M160 84q30 38 30 58a30 30 0 01-60 0q0-20 30-58z" fill="#0b2d34"/><path d="M146 150q7-7 14 0t14 0" stroke="#37c3cf" stroke-width="5" fill="none"/></svg>
-</div></section>
-
-<section class="band end" id="see"><div class="in">
- <h2>See your own plant in Tailwater</h2>
- <ol class="steps"><li><h3>Send your plant name</h3><p>That's all we need to start.</p></li><li><h3>We pull your permit</h3><p>Straight from the EPA.</p></li><li><h3>We build your plant</h3><p>Bench sheets, limits, sampling calendar, diagram and equipment.</p></li><li><h3>You look it over</h3><p>We walk through it with your own limits on screen.</p></li></ol>
- <div class="row"><a class="btn" href="mailto:greg@hydrointel.ai?subject=Show%20me%20my%20plant%20in%20Tailwater">Email greg@hydrointel.ai</a><a class="btn line" href="contact.html">More ways to reach us</a></div>
-</div></section>
+</header>
+<main class="home">
+  <svg class="plant-art" viewBox="0 0 640 360" aria-hidden="true">
+  <g class="art">
+    <path d="M0 150 H56"/><path d="M48 144 l8 6 -8 6"/>
+    <rect x="60" y="110" width="220" height="120" rx="6"/>
+    <path d="M60 140 H280" class="thin"/>
+    <circle class="bub" cx="92" cy="212" r="5" style="animation-delay:0s"/><circle class="bub" cx="120" cy="196" r="3.5" style="animation-delay:1.2s"/><circle class="bub" cx="150" cy="214" r="4" style="animation-delay:2.1s"/><circle class="bub" cx="178" cy="190" r="3" style="animation-delay:0.6s"/><circle class="bub" cx="206" cy="208" r="5" style="animation-delay:1.7s"/><circle class="bub" cx="232" cy="196" r="3.5" style="animation-delay:2.6s"/><circle class="bub" cx="110" cy="174" r="3" style="animation-delay:3.1s"/><circle class="bub" cx="196" cy="172" r="4" style="animation-delay:0.9s"/><circle class="bub" cx="250" cy="180" r="3" style="animation-delay:2.2s"/>
+    <path d="M280 170 H352"/><path d="M344 164 l8 6 -8 6"/>
+    <circle cx="452" cy="170" r="98"/>
+    <circle cx="452" cy="170" r="76" class="thin"/>
+    <circle cx="452" cy="170" r="12"/>
+    <path d="M452 170 L520 112 M452 170 L384 228" class="thin"/>
+    <path d="M550 170 H640"/><path d="M630 164 l8 6 -8 6"/>
+    <path d="M452 268 V320 H300" class="thin"/>
+    <text x="170" y="262">AERATION</text>
+    <text x="452" y="300">CLARIFIER</text>
+    <text x="600" y="156">EFF</text>
+    <text x="22" y="138">INF</text>
+    <text x="376" y="338">RAS / WAS</text>
+  </g>
+</svg>
+  <svg class="waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+  <path class="w1" d="M0,96 C180,60 360,132 540,104 C720,76 900,40 1080,72 C1260,104 1350,124 1440,108 L1440,200 L0,200 Z"/>
+  <path class="w2" d="M0,128 C200,104 380,160 600,138 C820,116 980,92 1180,118 C1300,134 1380,146 1440,140 L1440,200 L0,200 Z"/>
+  <path class="w3" d="M0,160 C240,146 420,180 660,168 C900,156 1100,148 1300,164 C1360,169 1410,172 1440,170 L1440,200 L0,200 Z"/>
+</svg>
+  <div class="wrap">
+    <p class="eyebrow">Tailwater, the Plant Data Analyst</p>
+    <h1>Plant software built by an operator, for water and wastewater plants.</h1>
+    <p class="lead">Bench sheets, permit limits, sampling, reports and maintenance in one program. We pull your permit from the EPA and set it up for your plant.</p>
+    <div class="quick">
+      <a class="btn" href="https://hydrointel-backend-329952321282.us-east1.run.app/plant/">Sign in to Tailwater</a>
+      <a class="btn" href="https://truerun-pilot-pqszvd6iha-ue.a.run.app/truerun/">Sign in to TrueRun</a>
+      <a class="btn ghost" href="mailto:greg@hydrointel.ai?subject=Tailwater%20demo%20link%20request">Request a demo link</a>
+    </div>
+    <div class="tiles">
+      <a class="tile" href="about.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15h16"/><path d="M6 15a6 6 0 0 1 12 0"/><path d="M12 9V6"/><path d="M8 19h8"/></svg><span>Who built it</span></a>
+      <a class="tile" href="operations.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 11h8M8 15h8M8 19h5"/></svg><span>Daily operations</span></a>
+      <a class="tile" href="process-control.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><circle cx="12" cy="18" r="1.4"/></svg><span>Process control</span></a>
+      <a class="tile" href="compliance.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Compliance and reporting</span></a>
+      <a class="tile" href="maintenance.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0-5 5L4 16l4 4 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Maintenance (CMMS)</span></a>
+      <a class="tile" href="plant-knowledge.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg><span>Plant knowledge</span></a>
+      <a class="tile" href="records.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Records you can trust</span></a>
+      <a class="tile" href="screens.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>See the screens</span></a>
+      <a class="tile" href="modules.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 17l8 4 8-4"/></svg><span>Modules and setup</span></a>
+      <a class="tile" href="contact.html"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><span>See your own plant</span></a>
+    </div>
+  </div>
 </main>
-<footer><div class="in"><span>&copy; <span id="yr">2027</span> Tailwater, powered by HydroIntel IQ. All rights reserved.</span><a href="contact.html">Contact</a></div></footer>
-<script>
-{
-const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-$('yr').textContent=new Date().getFullYear();
-$('bubs').innerHTML=Array.from({length:34},(_,i)=>`<circle class="bub" cx="${420+(i*47)%322}" cy="386" r="${3+i%4}" style="animation-delay:-${(i*.37%3.4).toFixed(2)}s;animation-duration:${2.8+i%5*.35}s"/>`).join('');
-// month chart: running averages computed from daily values
-const first=[10,11,10,12,13,15,17,18,19,20],bad=first.concat([20,19,18,19,18,17,18,17,18,17,18,17,16,17,18,17,16,17,17,16]),good=first.concat([18,15,13,12,11,11,10,11,10,10,11,10,10,11,10,10,11,10,10,10]);
-const run=a=>a.map((_,i)=>a.slice(0,i+1).reduce((s,v)=>s+v,0)/(i+1)),rb=run(bad),rg=run(good),sv=$('chart');
-function draw(){const d=+$('day').value,w=sv.clientWidth,h=sv.clientHeight,n=w<480,L=34,R=n?16:150,T=26,B=32,x=i=>L+(w-L-R)*(i-1)/29,y=v=>T+(h-T-B)*(19-v)/11,ln=(a,f)=>a.slice(f,d).map((v,i)=>(i?'L':'M')+x(i+f+1).toFixed(1)+' '+y(v).toFixed(1)).join('');
- let s=`<rect x="${L}" y="${T}" width="${w-L-R}" height="${y(15)-T}" fill="#ff6537" opacity=".16"/><path d="M${L} ${y(15)}H${w-R}" stroke="#ff6537" stroke-width="3"/><text x="${L+8}" y="${T+22}" fill="#ffb39b">Monthly average limit, 15 mg/L</text>`;
- for(const v of[9,12,18])s+=`<text x="0" y="${y(v)+5}" fill="#b5d3d7">${v}</text>`;
- for(const v of[1,10,20,30])s+=`<text x="${x(v)}" y="${h-6}" text-anchor="middle" fill="#b5d3d7">${v}</text>`;
- if(d>10)s+=`<path d="${ln(rb,9)}" fill="none" stroke="#ff8c69" stroke-width="5" stroke-linejoin="round"/><path d="${ln(rg,9)}" fill="none" stroke="#37c3cf" stroke-width="7" stroke-linejoin="round"/>`;
- s+=`<path d="${ln(rg.slice(0,10),0)}" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>`;
- if(d>=10)s+=`<path d="M${x(10)} ${y(rg[9])+14}V${h-B}" stroke="#fff" stroke-dasharray="3 6" stroke-width="2"/><circle cx="${x(10)}" cy="${y(rg[9])}" r="11" fill="#fff"/><circle cx="${x(10)}" cy="${y(rg[9])}" r="5" fill="#ff6537"/><text x="${x(10)+12}" y="${h-B-12}" fill="#fff">Climbing. Act now.</text>`;
- if(d==30){const e=(v,c,t)=>n?`<text x="${w-R}" y="${y(v)+(v>15?-12:28)}" text-anchor="end" fill="${c}">${t} ${v.toFixed(1)}</text>`:`<text x="${w-R+14}" y="${y(v)}" fill="${c}" style="font:700 34px 'Barlow Condensed',sans-serif">${v.toFixed(1)}</text><text x="${w-R+14}" y="${y(v)+20}" fill="${c}">${t}</text>`;s+=e(rb[29],'#ff9c7d','Found day 30')+e(rg[29],'#7fe6ee','Caught day 10');}
- sv.innerHTML=s;$('dayOut').textContent='Day '+d}
-let tm;const stop=()=>{clearInterval(tm);tm=0;$('play').textContent='Play the month'};
-const play=()=>{stop();$('day').value=1;draw();$('play').textContent='Stop';tm=setInterval(()=>{$('day').value=+$('day').value+1;draw();if(+$('day').value>=30)stop()},190)};
-$('play').onclick=()=>tm?stop()||($('day').value=30,draw()):play();$('day').oninput=()=>{stop();draw()};
-const ro=new ResizeObserver(draw);ro.observe(sv);
-if(!calm){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();play()}},{threshold:.6});io.observe(sv)}
-// questions: answers match the sample plant shown in the screens below
-const Q=[['What was my average BOD in September?','12.7 mg/L','Under your 15 mg/L monthly limit. The highest single day was 16, against a daily limit of 20.','From 30 final effluent results, September 2026.'],['Am I missing any samples for September?','pH: 0 of 30','Your permit asks for a pH grab every day and none are entered yet. Everything else for the month is complete.','From permit sampling frequency compared with results on file, September 2026.'],['How close is my flow to the permit?','1.96 MGD','Your monthly average limit is 3 MGD, so you used about 65% of it.','From 30 days of effluent flow, September 2026.']];
-let tt;function ask(i,type){clearInterval(tt);const q=Q[i];[...$('qs').children].forEach((b,j)=>b.setAttribute('aria-pressed',j==i));const show=()=>{$('an').textContent=q[1];$('at').textContent=q[2];$('as').textContent=q[3]+' Example using the sample plant.'};
- if(!type||calm){$('aq').textContent=q[0];return show()}$('an').textContent=$('at').textContent=$('as').textContent='';let k=0;tt=setInterval(()=>{$('aq').textContent=q[0].slice(0,++k);if(k>=q[0].length){clearInterval(tt);tt=setTimeout(show,300)}},24)}
-$('qs').innerHTML=Q.map(q=>`<button aria-pressed="false">${q[0]}</button>`).join('');[...$('qs').children].forEach((b,i)=>b.onclick=()=>ask(i,1));ask(0);
-// screens
-const S=[['compliance','Filing readiness','Each permit limit is checked against your data, and anything missing is flagged before you file.'],['dashboard','Dashboard','Latest readings and trend tiles for the plant you are running.'],['plant-diagram','Plant diagram','Follow the flow from the headworks to the outfall, with readings and tank levels where they happen.'],['sampling-calendar','Sampling calendar','Required samples are laid out for you on your lab\'s pickup days.'],['current-conditions','Current conditions','Tank levels and sensor health in one place, so a silent probe doesn\'t go unnoticed.']];
-$('tabs').innerHTML=S.map((s,i)=>`<button aria-pressed="${!i}">${s[1]}</button>`).join('');
-$('rail').innerHTML=S.map(s=>`<figure><img src="images/${s[0]}.png" width="1440" height="900" alt="${s[1]} screen in Tailwater"><figcaption>${s[2]}</figcaption></figure>`).join('');
-const rail=$('rail'),go=i=>rail.scrollTo({left:rail.children[i].offsetLeft-rail.offsetLeft,behavior:calm?'auto':'smooth'}),cur=()=>Math.round(rail.scrollLeft/(rail.clientWidth+24));
-[...$('tabs').children].forEach((b,i)=>b.onclick=()=>go(i));
-rail.addEventListener('scroll',()=>[...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==cur())));
-rail.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();go(Math.max(0,Math.min(4,cur()+k)))}};
-// topics: same ten links as the current site
-const T=[['operations','Daily operations','Bench sheets, rounds, operator notes and graphs','<path d="M9 3h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 11h8M8 15h8M8 19h5"/>'],['process-control','Process control','Mass balance, chemicals, reagents and the plant diagram','<path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><circle cx="12" cy="18" r="1.4"/>'],['compliance','Compliance and reporting','Permit limits, sampling calendar, eDMR, biosolids and pretreatment','<path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>'],['maintenance','Maintenance (CMMS)','Work orders, PMs, equipment and parts','<path d="M14.5 5.5a4 4 0 0 0-5 5L4 16l4 4 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/>'],['plant-knowledge','Plant knowledge','Your best operator\'s know-how, kept at the plant','<path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/>'],['records','Records you can trust','A name on every number and a full audit trail','<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'],['screens','See the screens','Tailwater running a sample plant','<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>'],['modules','Modules and setup','Water or wastewater, and we set it up for you','<path d="M12 3l8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 17l8 4 8-4"/>'],['about','Who built it','Forty years of running plants','<path d="M4 15h16"/><path d="M6 15a6 6 0 0 1 12 0"/><path d="M12 9V6"/><path d="M8 19h8"/>'],['contact','See your own plant','Send us your plant name','<path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/>']];
-$('tl').innerHTML=T.map(t=>`<a href="${t[0]}.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${t[3]}</svg><div><h3>${t[1]}</h3><p>${t[2]}</p></div><b aria-hidden="true">&rarr;</b></a>`).join('');
-}
-</script>
-</body></html>
+<footer>
+  <div class="wrap">&copy; <span id="yr">2026</span> Tailwater, powered by HydroIntel IQ. All rights reserved.</div>
+</footer>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
