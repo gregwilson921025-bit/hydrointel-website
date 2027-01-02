@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap");
   :root {
     --bg: #f6f9fc; --surface: #ffffff; --ink: #14202e; --muted: #52627a;
     --line: #dbe4ee; --brand: #0b6fb8; --brand-ink: #ffffff; --brand-soft: #e4f1fb;
@@ -152,3 +153,12 @@ header.top .wrap { padding-top: 10px; padding-bottom: 10px; }
 .topic-band .waves { height: 70px; }
 .topic-band .sub { margin-bottom: 0; }
 @media (max-width: 700px) { .plant-art { width: 90vw; right: -30vw; top: 4px; opacity: calc(var(--art-op) * .7); } .waves { height: 90px; } }
+
+/* 2027 look: matches the new homepage, one palette in every theme */
+:root, :root[data-theme="dark"], :root:not([data-theme="light"]) { color-scheme: light; --bg:#fff; --surface:#fff; --ink:#0b2329; --muted:#35545a; --line:#b9cfd2; --brand:#0f5f6a; --brand-ink:#fff; --brand-soft:#dff4f5; --deep:#0b2d34; --wave1:#a9e3e8; --wave2:#6fd0d9; --wave3:#37c3cf; --art:#0f5f6a; --sky:#a9e3e8; }
+body { font-family: Barlow, "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, .brand { font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif; }
+.topic-head h1 { font-size: clamp(38px, 5vw, 60px); line-height: 1.02; }
+.card h3 { font-size: 25px; line-height: 1.1; } .card { border-radius: 8px; } .btn { border-radius: 6px; }
+.logo img { width: 112px; height: 112px; } .logo { gap: 16px; } .brand { font-size: 40px; } .brand small { font: 500 17px/1.3 Barlow, sans-serif; }
+@media (max-width: 560px) { .logo img { width: 84px; height: 84px; } .logo { gap: 12px; } .brand { font-size: 32px; } .brand small { font-size: 14px; } }
