@@ -58,3 +58,14 @@ button:disabled { cursor: wait; opacity: .75; }
 @media (forced-colors: active) {
   select { appearance: auto; background-image: none; }
 }
+
+footer { padding-block: 12px; }
+footer .in { align-items: baseline; }
+footer summary { padding-block: 10px; cursor: pointer; font-weight: 600; }
+footer nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); padding-block: 6px 14px; }
+footer nav a { white-space: normal; line-height: 1.35; }
+footer :focus-visible { outline-color: white; }
+footer details { flex: 1; }
+@media (max-width: 540px) {
+  footer details[open] { flex-basis: 100%; }
+}
