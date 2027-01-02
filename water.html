@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drinking water | Tailwater</title>
+<meta name="description" content="Drinking water software: treatment readings, chlorine residuals, sampling calendar, lead and copper, work orders and monthly operating reports in one program.">
+<link rel="icon" type="image/png" href="images/tailwater-emblem.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="home.css?v=20270107">
+</head>
+<body>
+<header><div class="in">
+ <a class="logo" href="index.html"><img src="images/tailwater-emblem.png" alt="Tailwater emblem"><span>Tailwater<small>Powered by HydroIntel IQ</small></span></a>
+ <div class="side"><a class="watch" id="watch" href="video/tailwater-demo-wide.mp4"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#ff6537"/><path d="M14 10.5v15l12-7.5z" fill="#fff"/></svg><span>Watch the 5-minute demo</span></a><nav aria-label="Main"><a href="wastewater.html">Wastewater</a><a href="water.html" aria-current=page>Drinking water</a><a href="capital.html">Capital improvement plan</a><a href="truerun.html">TrueRun</a><a href="contact.html">Contact</a><a href="https://hydrointel-backend-329952321282.us-east1.run.app/plant/">Sign in</a></nav></div>
+</div></header>
+<main>
+<section class="hero">
+ <div class="txt"><div class="in">
+  <h1>Drinking water, from the source to the tap</h1>
+  <p>Follow one system from the morning round to the monthly operating report, with the plant and the town in one place.</p>
+  <div class="row"><a class="btn hot" href="mailto:greg@hydrointel.ai?subject=Tailwater%20demo%20information%20request">Request demo information</a><a class="btn" href="https://hydrointel-backend-329952321282.us-east1.run.app/plant/">Sign in to Tailwater</a></div>
+ </div></div>
+ <svg class="scene" id="sd" viewBox="0 0 1600 470" role="img" aria-label="Cutaway of a drinking water plant. River water enters on the left, passes through mixing, a filter and the clearwell, then is pumped to a water tower, a house and a fire hydrant on the right.">
+  <defs><linearGradient id="clean" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#7be3ea"/><stop offset="1" stop-color="#1fa3b4"/></linearGradient><linearGradient id="soil" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#12454f"/><stop offset="1" stop-color="#0b2d34"/></linearGradient><linearGradient id="raw" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8cc7b4"/><stop offset="1" stop-color="#4f8f86"/></linearGradient><clipPath id="ri"><path d="M0 232H196L150 470H0Z"/></clipPath><clipPath id="fl"><rect x="346" y="196" width="268" height="208"/></clipPath><clipPath id="cw"><rect x="1006" y="226" width="208" height="178"/></clipPath></defs>
+  <circle cx="1130" cy="82" r="44" fill="#fff4dc"/>
+  <g class="cloud" fill="#fff" opacity=".8"><path d="M760 74q8-26 36-20 14-24 42-8 30-4 30 28z"/><path d="M980 52q6-16 24-12 12-16 30-4 20 0 20 16z"/></g>
+  <path d="M0 166Q200 96 400 140T820 124T1230 126T1600 100V240H0Z" fill="#8fcfc9"/><path d="M0 190Q240 138 520 168T1060 154T1600 158V260H0Z" fill="#4fa39c"/>
+  <path d="M170 186H1600V470H120Z" fill="url(#soil)"/><path d="M166 180H1600V194H172Z" fill="#2f7d63"/>
+  <!-- river and intake -->
+  <path d="M0 214H196L150 470H0Z" fill="#12454f"/><g clip-path="url(#ri)"><path d="M0 244H200V470H0Z" fill="url(#raw)"/><path class="surf" d="M-10 244q20-9 40 0t40 0 40 0 40 0 40 0 40 0 40 0V258H-10Z" fill="#cdeee2"/><g class="fish"><path d="M100 400q24-20 48 0-24 20-48 0zM146 400l16-11v22z" fill="#ff6537"/><circle cx="112" cy="397" r="2.5" fill="#0b2329"/></g><path d="M0 446Q80 424 200 444V470H0Z" fill="#0f5f6a"/></g>
+  <path d="M232 92H316V186H232Z" fill="#f4efe6"/><path d="M296 92h20v94h-20z" fill="#dcd3c4"/><path d="M222 94L274 64 326 94Z" fill="#0f5f6a"/><path d="M250 116h32v30h-32z" fill="#37c3cf"/>
+  <path d="M84 278H262V212H346V256H306V322H84Z" fill="#dcd3c4"/><path d="M84 284H268V218H360V250H300V316H84Z" fill="#6fae9f"/><path class="flow" d="M90 300H284V234H350" stroke="#e5fff4"/><path d="M76 272h14v56H76z" fill="#0b2d34"/>
+  <!-- mixing -->
+  <path d="M330 176H630V420H330Z" fill="#f4efe6"/><path d="M614 176h16v244h-16z" fill="#cbc1b0"/><rect x="346" y="176" width="268" height="228" fill="#0b2d34"/>
+  <g clip-path="url(#fl)"><rect x="346" y="206" width="268" height="200" fill="url(#raw)"/><path class="surf" d="M340 206q20-8 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V218H340Z" fill="#c4ecdd"/><g id="floc" fill="#f3ead2"></g></g>
+  <path d="M322 168H638" stroke="#0b2d34" stroke-width="7"/><g fill="#ff6537"><path d="M396 142h36v26h-36zM528 142h36v26h-36z"/></g><path d="M414 168V352M546 168V352" stroke="#0b2d34" stroke-width="8"/><g stroke="#0b2d34" stroke-width="7" fill="none"><path class="pad" d="M374 262H454M374 312H454M374 352H454M374 262V352M454 262V352"/><path class="pad" style="animation-delay:-1.6s" d="M506 262H586M506 312H586M506 352H586M506 262V352M586 262V352"/></g>
+  <path d="M630 212H724V256H630Z" fill="#dcd3c4"/><path d="M614 218H736V250H614Z" fill="#74bdb0"/><path class="flow" d="M616 234H730" stroke="#eafff8"/>
+  <!-- filter -->
+  <path d="M700 176H930V420H700Z" fill="#f4efe6"/><path d="M914 176h16v244h-16z" fill="#cbc1b0"/><rect x="716" y="176" width="198" height="228" fill="#0b2d34"/><path d="M716 206H914V286H716Z" fill="#7fd3d4"/><path d="M716 286H914V322H716Z" fill="#3c4547"/><path d="M716 322H914V362H716Z" fill="#dcbf82"/><path d="M716 362H914V404H716Z" fill="#8b979a"/>
+  <path d="M742 226V396M790 226V396M838 226V396M886 226V396" class="flow" stroke="#fff"/>
+  <path d="M914 370H1022V404H914Z" fill="#4fc0c8"/><path d="M930 364H1000V370H930ZM930 404H1000V410H930Z" fill="#dcd3c4"/><path class="flow" d="M916 387H1020" stroke="#fff"/>
+  <!-- clearwell -->
+  <path d="M990 200H1230V420H990Z" fill="#f4efe6"/><path d="M1214 200h16v220h-16z" fill="#cbc1b0"/><rect x="1006" y="216" width="208" height="188" fill="#0b2d34"/><g clip-path="url(#cw)"><rect x="1006" y="246" width="208" height="160" fill="url(#clean)"/><path class="surf" d="M1000 246q20-8 40 0t40 0 40 0 40 0 40 0 40 0 40 0V258H1000Z" fill="#c9f7f8"/></g>
+  <path d="M1040 104H1180V186H1040Z" fill="#f4efe6"/><path d="M1146 104h34v82h-34z" fill="#dcd3c4"/><path d="M1028 106L1052 80H1168L1192 106Z" fill="#0f5f6a"/><path d="M1060 126h30v28h-30z" fill="#37c3cf"/><path d="M1152 132h22v54h-22z" fill="#0b2d34"/>
+  <!-- to town -->
+  <path d="M1214 312H1600V348H1214Z" fill="#dcd3c4"/><path d="M1206 318H1600V342H1206Z" fill="#5fd6e0"/><path class="flow" d="M1210 330H1600" stroke="#fff"/>
+  <path d="M1312 110H1328V324H1312Z" fill="#5fd6e0"/><path d="M1270 186L1292 96M1370 186L1348 96M1278 152H1362" stroke="#dcd3c4" stroke-width="7"/><path d="M1252 62Q1252 26 1320 22T1388 62Q1388 108 1320 112T1252 62Z" fill="#fff"/><path d="M1320 22q68 4 68 40 0 46-68 50 34-40 0-90z" fill="#cfe3e5"/><path d="M1320 44q14 18 14 28a14 14 0 01-28 0q0-10 14-28z" fill="#0f5f6a"/>
+  <path d="M1428 126H1510V186H1428Z" fill="#fff4dc"/><path d="M1492 126h18v60h-18z" fill="#e3d3b4"/><path d="M1416 128L1469 88 1522 128Z" fill="#ff6537"/><path d="M1440 140h20v20h-20z" fill="#37c3cf"/><path d="M1470 146h18v40h-18z" fill="#0b2d34"/><path d="M1462 186h12v138h-12z" fill="#5fd6e0"/>
+  <path d="M1556 186h12v138h-12z" fill="#5fd6e0"/><path d="M1548 148h28v38h-28z" fill="#ff6537"/><path d="M1548 148q14-18 28 0zM1540 160h44v10h-44zM1542 182h40v6h-40z" fill="#c93f16"/><path class="spray" d="M1584 165q12 2 16 21" stroke="#bff4f8" stroke-width="6" fill="none"/>
+  <!-- tags -->
+  <circle class="drop wdrop" r="9" fill="#fff" stroke="#0b2d34" stroke-width="3"/>
+  <g class="tag" style="animation-delay:10s"><rect x="1020" y="278" width="180" height="96" rx="8" fill="#fff"/><text class="lab" x="1034" y="302">Turbidity leaving</text><text class="num" x="1034" y="334">0.15 NTU</text><text class="lab" x="1034" y="360">Daily limit 0.3</text></g>
+  <g class="tag" style="animation-delay:14s"><path d="M1388 366h66l12-20 12 20h94a8 8 0 018 8v76a8 8 0 01-8 8h-184a8 8 0 01-8-8v-76a8 8 0 018-8z" fill="#fff"/><text class="lab" x="1396" y="390">Chlorine in town</text><text class="num" x="1396" y="422">0.4 mg/L</text><text class="lab" x="1396" y="446">Minimum 0.2</text></g>
+  <text x="26" y="206" style="fill:#0b2d34">River</text><text x="454" y="450">Mixing</text><text x="794" y="450">Filter</text><text x="1076" y="450">Clearwell</text>
+ </svg>
+</section>
+<section class="band month"><div class="in two">
+ <div><h2>Low chlorine gives you a warning first</h2>
+  <p>The residual in town slides for days before it drops under the minimum. See it on day 10 and you can flush the line. See it at month end and it has already happened.</p>
+  <button class="btn" id="play">Play the month</button></div>
+ <div><svg id="chart" role="img" aria-label="Chlorine residual across a 30 day month against a minimum of 0.2. Flushed on day 10 it recovers. Found at month end it has been under the minimum for days."></svg>
+  <div class="ctl"><output id="dayOut" for="day">Day 30</output><input id="day" type="range" min="1" max="30" value="30" aria-label="Day of the month"></div>
+  <p class="small">Example numbers, made up to show how it works.</p></div>
+</div></section>
+<section class="band route"><div class="in"><h2>The whole route, start to finish</h2>
+<ol class="stops">
+<li><i aria-hidden="true">1</i><div><h3>Walk the round</h3><p>Wellhouse, pump hours, filters, clearwell and chemical room. Type the chlorine at the entry point and it goes on the record.</p></div><img src="images/route-dw-rounds.webp" width="923" height="656" loading="lazy" alt="A morning plant round with pump hours and a chlorine box"></li>
+<li><i aria-hidden="true">2</i><div><h3>Fill in the bench sheet</h3><p>Flow, chlorine, turbidity, fluoride and pH go in by day. Chlorine feed works itself out in pounds.</p></div><img src="images/route-dw-bench.webp" width="798" height="742" loading="lazy" alt="A daily treatment bench sheet"></li>
+<li><i aria-hidden="true">3</i><div><h3>See the trend</h3><p>Put any two readings on one graph. The low chlorine day and the high turbidity day stand out right away.</p></div><img src="images/route-dw-graph.webp" width="1524" height="623" loading="lazy" alt="A graph of free chlorine and turbidity at the entry point"></li>
+<li><i aria-hidden="true">4</i><div><h3>Check it against the rules</h3><p>Each limit is listed with how often it is due, how many samples are on file and what the number came to.</p></div><img src="images/route-dw-compliance.webp" width="1830" height="539" loading="lazy" alt="Monthly filing readiness for drinking water limits"></li>
+<li><i aria-hidden="true">5</i><div><h3>Know which samples are due</h3><p>Required samples are laid out on your lab's pickup day, through the month.</p></div><img src="images/route-dw-sampling.webp" width="1860" height="759" loading="lazy" alt="Sampling calendar with coliform, lead, copper and nitrate samples"></li>
+<li><i aria-hidden="true">6</i><div><h3>Look after the town too</h3><p>Hydrant flushing, pump service and plant rounds land on one calendar.</p></div><img src="images/route-dw-calendar.webp" width="1860" height="732" loading="lazy" alt="Calendar with hydrant flushing, pump service and rounds"></li>
+<li><i aria-hidden="true">7</i><div><h3>Send the monthly operating report</h3><p>It is built from the readings already on file. You look it over, then send it.</p></div><img src="images/route-dw-reports.webp" width="1842" height="411" loading="lazy" alt="Water monthly operating reports, one draft and three submitted"></li>
+<li><i aria-hidden="true">8</i><div><h3>Plan what to replace</h3><p>The Capital Plan lists equipment past its expected life, what it costs and which year to do it. Print the board report and take it to the council or board.</p></div><img src="images/route-dw-capital.webp" width="1860" height="810" loading="lazy" alt="Capital Plan with the total, the amount due in 2027 and a bar for each year"></li>
+</ol>
+<p class="small" style="margin-top:28px">Real screens with made-up sample data. Names, permit numbers and readings are not from a real site.</p></div></section>
+<section class="band ask"><div class="in two">
+ <div><h2>Ask your system a question</h2><div class="qs" id="qs"></div></div>
+ <div class="ans" aria-live="polite"><p class="q" id="aq"></p><div class="big" id="an"></div><p id="at"></p><p class="src" id="as"></p></div>
+</div></section>
+<section class="band can"><div class="in"><h2>Also on the drinking water side</h2><ul><li>Lead and copper sites</li><li>Operator notes</li><li>Lab reagents</li><li>Chemicals</li><li>Plant diagram</li><li>Formulas</li><li>Work orders and PMs</li><li>Equipment and criticality</li><li>Inventory and purchasing</li><li>Graphs</li><li>Audit trail</li><li>Backups</li></ul></div></section>
+<section class="band who"><div class="in two">
+ <div><blockquote>“Every screen in it came from a problem at one of my plants: a missed sample, a rejected eDMR file, a lost work order.”</blockquote>
+ <p style="margin-bottom:24px">Greg Wilson has run water and wastewater plants for 40 years, and still runs them today as a contract operator.</p><a class="btn hot" href="about.html">Who built it</a></div>
+ <svg viewBox="0 0 320 240" aria-hidden="true"><path d="M30 176Q36 50 160 44T290 176Z" fill="#fff"/><path d="M160 44q118 0 130 132H214Q214 80 160 44Z" fill="#cfe3e5"/><path d="M138 40h44v136h-44z" fill="#e9f4f5"/><path d="M182 40v136h-12V40z" fill="#b9d3d6"/><path d="M10 176H310q4 24-20 26H30q-24-2-20-26z" fill="#37c3cf"/><path d="M160 84q30 38 30 58a30 30 0 01-60 0q0-20 30-58z" fill="#0b2d34"/><path d="M146 150q7-7 14 0t14 0" stroke="#37c3cf" stroke-width="5" fill="none"/></svg>
+</div></section>
+<section class="band end" id="see"><div class="in">
+ <h2>Contact us</h2>
+ <div class="row" style="margin-top:24px"><a class="btn" href="mailto:greg@hydrointel.ai">Email greg@hydrointel.ai</a></div>
+</div></section>
+</main>
+<footer><div class="in"><span>&copy; <span id="yr">2027</span> Tailwater, powered by HydroIntel IQ. All rights reserved.</span><a href="index.html">Home</a><a href="contact.html">Contact</a></div></footer>
+<script>window.PG={"qa": [["What was the lowest chlorine in town in November?", "0.4 mg/L", "At the Maple Street tap. Your minimum there is 0.2 mg/L.", "From distribution results, November 2026. Example using the sample plant."], ["Did turbidity leaving the plant stay under the limit?", "0.15 NTU", "That was the highest reading in November, against a daily limit of 0.3.", "From entry point results, November 2026. Example using the sample plant."], ["Am I missing any samples?", "HAA5: 0 of 1", "Haloacetic acids are due once this quarter at Maple Street and none is on file yet.", "From the monitoring schedule compared with results on file, November 2026. Example using the sample plant."]], "chart": {"first": [1.0, 0.98, 0.95, 0.91, 0.86, 0.81, 0.75, 0.69, 0.61, 0.53], "bad": [0.48, 0.43, 0.39, 0.35, 0.31, 0.28, 0.25, 0.22, 0.19, 0.18, 0.17, 0.16, 0.16, 0.15, 0.15, 0.14, 0.14, 0.13, 0.13, 0.12], "good": [0.64, 0.76, 0.86, 0.92, 0.95, 0.97, 0.96, 0.98, 0.97, 0.96, 0.98, 0.99, 0.97, 0.96, 0.98, 0.97, 0.96, 0.97, 0.98, 0.97], "lo": 0, "hi": 1.15, "ticks": [0.5, 1], "limit": 0.2, "bad_side": "below", "limlab": "Minimum in town, 0.2 mg/L", "act": "Sliding. Flush now.", "badlab": "Found day 30", "goodlab": "Flushed day 10", "dec": 2}}</script>
+<script src="home.js?v=20270106"></script>
+</body></html>
